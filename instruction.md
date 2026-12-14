@@ -1,4 +1,4 @@
-# GS System — Repository Instructions
+# GreenSync System — Repository Instructions
 
 This repository is where we organize our team's learning tasks and actual system development work. Please follow the folder structure and submission instructions so we can keep everything organized as we move forward.
 
